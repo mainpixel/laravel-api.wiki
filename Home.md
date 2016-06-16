@@ -1,0 +1,2 @@
+# Mainpixel Restfull API as a Laravel 5.2> Package    
+It's no secret that Mainpixel is build with Laravel. To provide our customers the best experience the can be expect we provide a full integrated Laravel package. 
